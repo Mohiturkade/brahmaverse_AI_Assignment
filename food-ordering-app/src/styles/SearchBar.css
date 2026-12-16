@@ -1,0 +1,25 @@
+
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 20px 20px;
+  padding: 12px;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+
+.search-container input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  background: transparent;
+}
+
+.search-container button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
